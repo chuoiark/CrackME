@@ -1,0 +1,7 @@
+*.o
+*.obj
+*.pdb
+*.tmp
+*.log
+build/
+.vs/
